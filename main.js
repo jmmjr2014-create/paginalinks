@@ -347,8 +347,3 @@ function setupClientCarousel(carousel) {
 }
 
 document.querySelectorAll('[data-client-carousel]').forEach(setupClientCarousel);
-
-const email = document.querySelector('.email-item');
-email?.addEventListener('keydown', event => {
-  if (event.key === 'Escape') email.open = false;
-});
